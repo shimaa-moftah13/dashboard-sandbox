@@ -48,7 +48,7 @@ export default function VerifyPage() {
     verifyToken();
   }, []);
 
-  // Resend verification email
+  
   const resendVerification = async () => {
     try {
       setResending(true);

@@ -49,7 +49,6 @@ export default function DashboardPage() {
     <div className={styles.container}>
       <h1 className={styles.title}>Dashboard</h1>
 
-      {/* Filters */}
       <div className={styles.filters}>
         <select
           className={styles.select}
@@ -71,14 +70,14 @@ export default function DashboardPage() {
         </select>
       </div>
 
-      {/* States */}
+
       {loading && <p className={styles.stateMessage}>Loading...</p>}
       {error && <p className={`${styles.stateMessage} ${styles.error}`}>{error}</p>}
       {!loading && !error && (!data || data.total === 0) && (
         <p className={styles.stateMessage}>No data available</p>
       )}
 
-      {/* KPI */}
+
       {data && data.total !== undefined && (
         <h2 className={styles.kpi}>Total Students: {data.total}</h2>
       )}
