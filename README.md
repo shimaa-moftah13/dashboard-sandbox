@@ -34,3 +34,23 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+
+
+## Environment Configuration
+
+### Why `NEXT_PUBLIC_` Prefix?
+In Next.js, only environment variables with `NEXT_PUBLIC_` prefix are embedded in the browser bundle. Other variables remain server-side only for security.
+
+### What NEVER to store in frontend env files?
+- API secret keys
+- Database credentials
+- JWT secrets
+- Private encryption keys
+- Password or sensitive tokens
+
+### How environments differ:
+- **Development**: Local API, debug features enabled
+- **Staging**: Testing API, real data but not customer-facing
+- **Production**: Live API, monitoring enabled, minimal logging
